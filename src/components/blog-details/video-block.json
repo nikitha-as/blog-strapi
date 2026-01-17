@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blog_details_video_blocks",
+  "info": {
+    "displayName": "videoBlock"
+  },
+  "options": {},
+  "attributes": {
+    "video": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "videos"
+      ]
+    }
+  },
+  "config": {}
+}
